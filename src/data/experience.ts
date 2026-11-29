@@ -117,7 +117,7 @@ export const resumes: ResumeFile[] = [
     label: "Hardware Engineering Resume",
     description:
       "Hardware-leaning version with EDA tools, FPGA, manufacturing, and systems coursework.",
-    href: "/resumes/kaushik-selvakumar-engineering.pdf",
+    href: "/resumes/kaushik-selvakumar-hwe.pdf",
     focus: ["Hardware", "EDA", "Manufacturing"],
   },
 ];
