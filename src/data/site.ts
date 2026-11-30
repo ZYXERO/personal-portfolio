@@ -4,7 +4,7 @@ export const site = {
   name: "Kaushik Selvakumar",
   shortName: "Kaushik",
   title: "Computer Engineering · AI, Cloud & Full-Stack",
-  location: "Tampa, Florida",
+  location: "Jacksonville, Florida",
   school: "University of South Florida",
   email: "kaushik.selvakumar@gmail.com",
   graduation:
